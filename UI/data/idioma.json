@@ -1,0 +1,62 @@
+[
+  {
+    "id": "0",
+    "es": "Validador de DNI",
+    "en": "ID Card Validator"
+  },
+  {
+    "id": "1",
+    "es": "Número DNI:",
+    "en": "ID Number:"
+  },
+  {
+    "id": "2",
+    "es": "Nombre:",
+    "en": "First name:"
+  },
+  {
+    "id": "3",
+    "es": "Apellido:",
+    "en": "Last name:"
+  },
+  {
+    "id": "4",
+    "es": "Validar",
+    "en": "Validate"
+  },
+  {
+    "id": "5",
+    "es": "Limpiar",
+    "en": "Clear"
+  },
+  {
+    "id": "6",
+    "es": "DNI No Válido",
+    "en": "Invalid ID Card"
+  },
+  {
+    "id": "7",
+    "es": "DNI Válido",
+    "en": "Valid ID Card"
+  },
+  {
+    "id": "8",
+    "es": "Idioma",
+    "en": "Language"
+  },
+  {
+    "id": "9",
+    "es": "Español",
+    "en": "Spanish"
+  },
+  {
+    "id": "10",
+    "es": "Inglés",
+    "en": "English"
+  },
+  {
+    "id": "11",
+    "es": "La letra correcta sería:",
+    "en": "The correct letter would be:"
+  }
+]
